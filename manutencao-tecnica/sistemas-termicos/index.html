@@ -736,17 +736,20 @@ section.section:last-of-type{margin-bottom:20px}
       <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20empresarial." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
       <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20empresarial%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
     </div>
-    <details class="request-details" data-request-composer hidden>
-      <summary>Preparar mensagem de atendimento</summary>
+    <details class="request-details">
+      <summary>Enviar solicitação pelo site</summary>
       <div class="contact-card">
-        <form data-request-form data-subject="Solicitação de atendimento empresarial - MAIA" data-origin="MAIA Empresarial — Sistemas Térmicos e Aquecimento Elétrico" data-page="https://maiaservtec.com.br/manutencao-tecnica/sistemas-termicos/">
-          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" rows="4" maxlength="1000" aria-describedby="orientacao-contato" required></textarea></label>
-          <p class="request-hint">Escolha o canal para abrir a mensagem preparada. Você confirma o envio no WhatsApp ou no e-mail.</p>
-          <div class="request-compose-actions">
-            <button type="submit" data-channel="whatsapp">Abrir no WhatsApp</button>
-            <button type="submit" data-channel="email">Abrir no e-mail</button>
-          </div>
-          <p class="privacy-note">Ao abrir um canal, a descrição será disponibilizada ao serviço escolhido. <a href="/privacidade/">Aviso de privacidade</a>.</p>
+        <form method="POST" data-request-form>
+          <input type="hidden" name="PAGE" value="/manutencao-tecnica/sistemas-termicos/">
+          <input type="hidden" name="REQUEST_ID" value="">
+          <input type="hidden" name="RETURN_ORIGIN" value="">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" maxlength="254" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" maxlength="3000" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
+          <button type="submit" disabled>Enviar solicitação</button>
+          <p class="privacy-note" data-request-status role="status" aria-live="polite" hidden></p>
+          <noscript><p class="privacy-note">Para enviar pelo site, ative JavaScript ou utilize os canais diretos acima.</p></noscript>
         </form>
       </div>
     </details>

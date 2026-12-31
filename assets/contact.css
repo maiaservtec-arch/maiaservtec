@@ -39,32 +39,4 @@
   .request-channel {min-height:64px}
 }
 
-/* Preparação local da mensagem, sem serviço intermediário. */
-.request-details[hidden] {display:none!important}
-.request-hint {
-  margin:0;
-  color:var(--muted);
-  font-size:.86rem;
-}
-.request-compose-actions {
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  justify-content:flex-start;
-}
-.contact-card .request-compose-actions button {
-  align-self:auto;
-  margin:0;
-  min-height:44px;
-}
-.contact-card .request-compose-actions button[data-channel="email"] {
-  background:#fff;
-  border-color:var(--border);
-}
-.contact-card .request-compose-actions button[data-channel="email"]:hover {
-  background:var(--green-soft);
-}
-@media(max-width:700px){
-  .request-compose-actions {flex-direction:column}
-  .contact-card .request-compose-actions button {width:100%}
-}
+.contact-card button:disabled {cursor:not-allowed;opacity:.65}
