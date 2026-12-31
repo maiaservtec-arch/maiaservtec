@@ -36,6 +36,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://maiaservtec.com.br/#business","name":"MAIA Serviços Técnicos","url":"https://maiaservtec.com.br/","email":"comercial@maiaservtec.com.br","logo":"https://maiaservtec.com.br/android-chrome-512x512.png","address":{"@type":"PostalAddress","addressLocality":"Mangaratiba","addressRegion":"RJ","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"comercial@maiaservtec.com.br","url":"https://wa.me/5521973057956","telephone":"+55-21-97305-7956"},"telephone":"+55-21-97305-7956"},{"@type":"WebSite","@id":"https://maiaservtec.com.br/#website","url":"https://maiaservtec.com.br/","name":"MAIA Serviços Técnicos","publisher":{"@id":"https://maiaservtec.com.br/#business"},"inLanguage":"pt-BR"}]}</script>
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <link rel="stylesheet" href="assets/contact.css">
+  <script defer src="/assets/contact.js"></script>
 </head>
 <body>
 
@@ -78,16 +79,17 @@
     <details class="request-details">
       <summary>Enviar solicitação pelo site</summary>
       <div class="contact-card">
-        <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Solicitação de atendimento - MAIA">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="ORIGEM_PAGINA" value="HOME">
+        <form method="POST" data-request-form>
+          <input type="hidden" name="PAGE" value="/">
+          <input type="hidden" name="REQUEST_ID" value="">
+          <input type="hidden" name="RETURN_ORIGIN" value="">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-          <input type="hidden" name="_next" value="https://maiaservtec.com.br/#contato">
-          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
-          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" maxlength="254" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" maxlength="3000" aria-describedby="orientacao-contato" required></textarea></label>
           <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
-          <button type="submit">Enviar solicitação</button>
+          <button type="submit" disabled>Enviar solicitação</button>
+          <p class="privacy-note" data-request-status role="status" aria-live="polite" hidden></p>
+          <noscript><p class="privacy-note">Para enviar pelo site, ative JavaScript ou utilize os canais diretos acima.</p></noscript>
         </form>
       </div>
     </details>

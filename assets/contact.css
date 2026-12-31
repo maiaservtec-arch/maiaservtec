@@ -38,3 +38,5 @@
   .request-channels {grid-template-columns:1fr}
   .request-channel {min-height:64px}
 }
+
+.contact-card button:disabled {cursor:not-allowed;opacity:.65}

@@ -628,6 +628,7 @@ section.section:last-of-type{margin-bottom:20px}
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Empresarial","item":"https://maiaservtec.com.br/empresas/"},{"@type":"ListItem","position":2,"name":"Manutenção Técnica","item":"https://maiaservtec.com.br/manutencao-tecnica/"},{"@type":"ListItem","position":3,"name":"Equipamentos Rotativos e Sistemas de Agitação","item":"https://maiaservtec.com.br/manutencao-tecnica/equipamentos-rotativos/"}]},{"@type":"Service","@id":"https://maiaservtec.com.br/manutencao-tecnica/equipamentos-rotativos/#service","name":"Equipamentos Rotativos e Sistemas de Agitação","description":"Manutenção de centrífugas, agitadores, shakers e outros equipamentos rotativos e temporizados, com diagnóstico e testes funcionais.","serviceType":"Equipamentos Rotativos e Sistemas de Agitação","url":"https://maiaservtec.com.br/manutencao-tecnica/equipamentos-rotativos/","provider":{"@id":"https://maiaservtec.com.br/#business"},"audience":{"@type":"Audience","audienceType":"Empresas, laboratórios e instituições"},"areaServed":["Mangaratiba","Itaguaí","Angra dos Reis","Rio de Janeiro","Duque de Caxias","Santa Cruz","Campos Elíseos","Piraí","Volta Redonda","Barra Mansa","Resende","Porto Real","Itatiaia","Três Rios","Macaé","Guaratinguetá","Taubaté","São José dos Campos","Juiz de Fora"]}]}</script>
   <link rel="describedby" href="/empresas/llms.txt" type="text/plain">
   <link rel="stylesheet" href="../../assets/contact.css">
+  <script defer src="/assets/contact.js"></script>
 </head>
 <body>
 
@@ -738,16 +739,17 @@ section.section:last-of-type{margin-bottom:20px}
     <details class="request-details">
       <summary>Enviar solicitação pelo site</summary>
       <div class="contact-card">
-        <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Solicitação de atendimento empresarial - MAIA">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="ORIGEM_PAGINA" value="EQUIPAMENTOS ROTATIVOS E SISTEMAS DE AGITAÇÃO">
+        <form method="POST" data-request-form>
+          <input type="hidden" name="PAGE" value="/manutencao-tecnica/equipamentos-rotativos/">
+          <input type="hidden" name="REQUEST_ID" value="">
+          <input type="hidden" name="RETURN_ORIGIN" value="">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-          <input type="hidden" name="_next" value="https://maiaservtec.com.br/manutencao-tecnica/equipamentos-rotativos/#contato">
-          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
-          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" maxlength="254" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" maxlength="3000" aria-describedby="orientacao-contato" required></textarea></label>
           <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
-          <button type="submit">Enviar solicitação</button>
+          <button type="submit" disabled>Enviar solicitação</button>
+          <p class="privacy-note" data-request-status role="status" aria-live="polite" hidden></p>
+          <noscript><p class="privacy-note">Para enviar pelo site, ative JavaScript ou utilize os canais diretos acima.</p></noscript>
         </form>
       </div>
     </details>
