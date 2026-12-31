@@ -429,11 +429,13 @@ header{
 .link-card a{
   display:inline-block;
   margin-bottom:4px;
-  color:var(--text);
-  font-size:.96rem;
-  font-weight:700;
+  color:var(--green-dark);
+  font-size:.92rem;
+  font-weight:750;
+  text-decoration:underline;
+  text-underline-offset:3px;
 }
-.link-card a:hover{color:var(--green-dark)}
+.link-card a:hover{color:var(--green-dark);background:var(--green-soft)}
 .link-card p{
   margin:0;
   max-width:800px;
@@ -623,13 +625,15 @@ section.section:last-of-type{margin-bottom:20px}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://maiaservtec.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Manutenção Técnica", "item": "https://maiaservtec.com.br/manutencao-tecnica/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Empresarial","item":"https://maiaservtec.com.br/empresas/"},{"@type":"ListItem","position":2,"name":"Manutenção Técnica","item":"https://maiaservtec.com.br/manutencao-tecnica/"}]},{"@type":"Service","@id":"https://maiaservtec.com.br/manutencao-tecnica/#service","name":"Manutenção Técnica","description":"Manutenção preventiva e corretiva de equipamentos e sistemas, com diagnóstico de falhas, intervenções técnicas e verificações funcionais.","serviceType":"Manutenção Técnica","url":"https://maiaservtec.com.br/manutencao-tecnica/","provider":{"@id":"https://maiaservtec.com.br/#business"},"audience":{"@type":"Audience","audienceType":"Empresas, laboratórios e instituições"},"areaServed":["Mangaratiba","Itaguaí","Angra dos Reis","Rio de Janeiro","Duque de Caxias","Santa Cruz","Campos Elíseos","Piraí","Volta Redonda","Barra Mansa","Resende","Porto Real","Itatiaia","Três Rios","Macaé","Guaratinguetá","Taubaté","São José dos Campos","Juiz de Fora"]}]}</script>
+  <link rel="describedby" href="/empresas/llms.txt" type="text/plain">
+  <link rel="stylesheet" href="../assets/contact.css">
 </head>
 <body>
 
 <header>
   <div class="container nav">
-    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="/">Início</a><a href="/manutencao-tecnica/">Manutenção</a><a href="/calibracao-ensaios/">Calibração e Ensaios</a><a href="/monitoramento-temperatura-umidade/">Monitoramento</a><a href="/gestao-metrologica-analise-certificados/">Gestão Metrológica</a><a href="/atendimento-tecnico-em-campo/">Atendimento</a><a href="/#sobre">Sobre</a><a href="/#contato">Contato</a></nav>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal"><a href="/empresas/">Início</a><a href="/manutencao-tecnica/">Manutenção</a><a href="/calibracao-ensaios/">Calibração e Ensaios</a><a href="/monitoramento-temperatura-umidade/">Monitoramento</a><a href="/gestao-metrologica-analise-certificados/">Gestão Metrológica</a><a href="/atendimento-tecnico-em-campo/">Atendimento</a><a href="/empresas/#sobre">Sobre</a><a href="/empresas/#contato">Contato</a></nav>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </div>
 </header>
@@ -638,7 +642,7 @@ section.section:last-of-type{margin-bottom:20px}
 <main id="top">
   <section class="hero">
     <div class="container hero-inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Início</a><span aria-hidden="true">›</span><span aria-current="page">Manutenção Técnica</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/empresas/">Empresarial</a><span aria-hidden="true">›</span><span aria-current="page">Manutenção Técnica</span></nav>
       <h1>MANUTENÇÃO TÉCNICA</h1>
       <p class="lead">Manutenção preventiva e corretiva de equipamentos e sistemas, com diagnóstico de falhas, intervenções técnicas e verificações funcionais.</p>
     </div>
@@ -668,19 +672,19 @@ section.section:last-of-type{margin-bottom:20px}
       <div class="section-head"><h2>Áreas de Atuação</h2></div>
       <div class="link-stack">
         <article class="link-card">
-  <a href="/manutencao-tecnica/sistemas-termicos/">Sistemas Térmicos e Aquecimento Elétrico</a>
+  <a href="/manutencao-tecnica/sistemas-termicos/">Conhecer sistemas térmicos e aquecimento elétrico <span aria-hidden="true">→</span></a>
   <p>Manutenção de equipamentos e sistemas de aquecimento, controle térmico e condicionamento ambiental.</p>
 </article>
         <article class="link-card">
-  <a href="/manutencao-tecnica/equipamentos-rotativos/">Equipamentos Rotativos e Sistemas de Agitação</a>
+  <a href="/manutencao-tecnica/equipamentos-rotativos/">Conhecer equipamentos rotativos e sistemas de agitação <span aria-hidden="true">→</span></a>
   <p>Manutenção de centrífugas, agitadores, shakers e outros equipamentos rotativos e temporizados.</p>
 </article>
         <article class="link-card">
-  <a href="/manutencao-tecnica/ventilacao-exaustao-fluxo-ar/">Sistemas de Ventilação, Exaustão e Fluxo de Ar</a>
+  <a href="/manutencao-tecnica/ventilacao-exaustao-fluxo-ar/">Conhecer sistemas de ventilação, exaustão e fluxo de ar <span aria-hidden="true">→</span></a>
   <p>Manutenção de capelas, sistemas de fluxo de ar, ventilação e exaustão.</p>
 </article>
         <article class="link-card">
-  <a href="/manutencao-tecnica/instrumentacao-controle/">Instrumentação, Controle e Automação</a>
+  <a href="/manutencao-tecnica/instrumentacao-controle/">Conhecer instrumentação, controle e automação <span aria-hidden="true">→</span></a>
   <p>Diagnóstico, manutenção, configuração e verificação de sensores, transmissores, indicadores, controladores e malhas de medição e controle.</p>
 </article>
       </div>
@@ -692,15 +696,15 @@ section.section:last-of-type{margin-bottom:20px}
       <div class="section-head"><h2>Outros Serviços</h2></div>
       <div class="link-stack">
         <article class="link-card">
-  <a href="/calibracao-ensaios/">Calibração e Ensaios</a>
+  <a href="/calibracao-ensaios/">Conhecer calibração e ensaios <span aria-hidden="true">→</span></a>
   <p>Calibração de instrumentos, medições, verificações e ensaios aplicados a equipamentos e sistemas.</p>
 </article>
         <article class="link-card">
-  <a href="/monitoramento-temperatura-umidade/">Sistemas de Monitoramento de Temperatura e Umidade</a>
+  <a href="/monitoramento-temperatura-umidade/">Conhecer os sistemas de monitoramento de temperatura e umidade <span aria-hidden="true">→</span></a>
   <p>Projeto e implantação de sistemas para monitoramento contínuo, registro e acompanhamento de temperatura e umidade.</p>
 </article>
         <article class="link-card">
-  <a href="/gestao-metrologica-analise-certificados/">Gestão Metrológica e Análise de Certificados</a>
+  <a href="/gestao-metrologica-analise-certificados/">Conhecer a gestão metrológica e análise de certificados <span aria-hidden="true">→</span></a>
   <p>Organização e acompanhamento de instrumentos e calibrações, com controle de prazos e histórico e análise dos resultados em relação à utilização prevista.</p>
 </article>
       </div>
@@ -715,7 +719,7 @@ section.section:last-of-type{margin-bottom:20px}
       <p class="lead">A manutenção técnica pode ser realizada diretamente na instalação do cliente, permitindo avaliar equipamentos e sistemas nas condições em que operam.</p>
     </div>
     <div class="link-stack"><article class="link-card">
-  <a href="/atendimento-tecnico-em-campo/">Atendimento Técnico em Campo</a>
+  <a href="/atendimento-tecnico-em-campo/">Conhecer o atendimento técnico em campo <span aria-hidden="true">→</span></a>
   <p>Atendimento técnico na instalação do cliente para manutenção, calibração, ensaios, instrumentação e sistemas de monitoramento.</p>
 </article></div>
   </div>
@@ -726,27 +730,29 @@ section.section:last-of-type{margin-bottom:20px}
 <section id="contato">
   <div class="container">
     <div class="section-head">
-      <h2>Contato</h2>
-      <p class="lead">Entre em contato para informar o equipamento, sistema ou necessidade de atendimento.</p>
+      <h2>Solicitar atendimento</h2>
+      <p class="lead" id="orientacao-contato">Informe o equipamento ou sistema, a localidade e a necessidade de atendimento.</p>
     </div>
-    <div class="contact-layout">
+    <div class="request-channels" aria-label="Canais de atendimento">
+      <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20empresarial." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
+      <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20empresarial%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
+    </div>
+    <details class="request-details">
+      <summary>Enviar solicitação pelo site</summary>
       <div class="contact-card">
         <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Novo contato - MAIA Serviços Técnicos">
+          <input type="hidden" name="_subject" value="Solicitação de atendimento empresarial - MAIA">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="ORIGEM_PAGINA" value="MANUTENÇÃO TÉCNICA">
-          <input type="text" name="_honey" style="display:none">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
           <input type="hidden" name="_next" value="https://maiaservtec.com.br/manutencao-tecnica/#contato">
-
-          <label>NOME SOLICITANTE <input type="text" name="NOME_SOLICITANTE" autocomplete="name" required></label>
-          <label>EMAIL <input type="email" name="EMAIL" autocomplete="email" required></label>
-          <label>TELEFONE <input type="text" name="TELEFONE" autocomplete="tel" required></label>
-          <label class="full">DESCRIÇÃO LIVRE <textarea name="DESCRICAO_LIVRE" rows="5" required></textarea></label>
-          <p class="privacy-note">Os dados enviados neste formulário serão utilizados para responder à sua solicitação e dar continuidade ao atendimento. <a href="/privacidade/">Saiba como tratamos seus dados.</a></p>
-          <button type="submit">Enviar</button>
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
+          <button type="submit">Enviar solicitação</button>
         </form>
       </div>
-    </div>
+    </details>
   </div>
 </section>
 
@@ -756,7 +762,7 @@ section.section:last-of-type{margin-bottom:20px}
   <div>WhatsApp: <a href="https://wa.me/5521973057956" target="_blank" rel="noopener">(21) 97305-7956</a></div>
   <div class="email">E-mail: <a href="mailto:comercial@maiaservtec.com.br">comercial@maiaservtec.com.br</a></div>
   <div class="loc">Mangaratiba – RJ</div>
-  <div class="footer-links"><a href="/privacidade/">Privacidade</a></div>
+  <div class="footer-links"><a href="/">MAIA Serviços Técnicos</a> · <a href="/privacidade/">Privacidade</a></div>
 </footer>
 
 <a href="https://wa.me/5521973057956?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Manuten%C3%A7%C3%A3o%20T%C3%A9cnica." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar com a MAIA pelo WhatsApp">

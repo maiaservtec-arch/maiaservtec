@@ -1,0 +1,40 @@
+/* Compartilhado por todas as páginas de solicitação de atendimento. */
+.request-channels {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin:0 0 18px;
+}
+.request-channel {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:4px;
+  min-height:76px;
+  border:1px solid var(--green);
+  border-radius:10px;
+  padding:12px 16px;
+  color:var(--green-dark);
+  background:var(--green-soft);
+  font-weight:750;
+  font-size:.98rem;
+  line-height:1.35;
+}
+.request-channel span {
+  color:var(--muted);
+  font-size:.88rem;
+  font-weight:600;
+  overflow-wrap:anywhere;
+}
+.request-channel-email {background:#fff;border-color:var(--border)}
+.request-channel:hover {background:rgba(47,158,68,.16);text-decoration:underline}
+.request-details {border-top:1px solid var(--border);padding-top:14px}
+.request-details summary {cursor:pointer;color:var(--green-dark);font-weight:700;font-size:.92rem}
+.request-details summary:focus-visible {outline:3px solid var(--green-dark);outline-offset:3px}
+.request-details[open] summary {margin-bottom:16px}
+.request-details [hidden] {display:none!important}
+.division-stack .division-link {margin-top:0}
+@media(max-width:700px){
+  .request-channels {grid-template-columns:1fr}
+  .request-channel {min-height:64px}
+}

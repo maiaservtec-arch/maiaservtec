@@ -393,11 +393,13 @@ header{
 .link-card a{
   display:inline-block;
   margin-bottom:4px;
-  color:var(--text);
-  font-size:.96rem;
-  font-weight:700;
+  color:var(--green-dark);
+  font-size:.92rem;
+  font-weight:750;
+  text-decoration:underline;
+  text-underline-offset:3px;
 }
-.link-card a:hover{color:var(--green-dark)}
+.link-card a:hover{color:var(--green-dark);background:var(--green-soft)}
 .link-card p{
   margin:0;
   max-width:800px;
@@ -583,3 +585,12 @@ section.section:last-of-type{margin-bottom:20px}
   .whatsapp-float{width:50px;height:50px;bottom:20px;right:20px}
   .whatsapp-icon{width:28px;height:28px}
 }
+
+/* Navegação entre divisões e ações de contato. */
+.division-stack{grid-template-columns:repeat(2,minmax(0,1fr))}
+.division-link{display:inline-block;margin-top:15px;color:var(--green-dark);font-size:.92rem;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+.division-link:hover,.contact-action:hover{color:var(--green-dark);background:var(--green-soft)}
+.contact-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:16px 0 4px}
+.contact-actions>a:not(.contact-action){color:var(--green-dark);font-weight:700;text-decoration:underline;overflow-wrap:anywhere}
+.contact-action{display:inline-block;border:1px solid var(--green);background:var(--green-soft);border-radius:999px;padding:10px 17px;font-weight:700;color:var(--text);font-size:.92rem}
+@media(max-width:700px){.division-stack{grid-template-columns:1fr}.contact-actions{align-items:flex-start;flex-direction:column}}

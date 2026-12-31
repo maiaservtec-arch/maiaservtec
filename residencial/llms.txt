@@ -1,0 +1,18 @@
+# MAIA Residencial
+
+> Assistência técnica domiciliar independente no município de Mangaratiba, Rio de Janeiro, Brasil, incluindo Muriqui. Atendimento mediante avaliação e agendamento.
+
+## Serviço
+
+- [Apresentação residencial](https://maiaservtec.com.br/residencial/): abrangência e canal de atendimento.
+- [Manutenção e conserto de lavadoras de roupas](https://maiaservtec.com.br/residencial/lavadoras/): diagnóstico de falhas, reparos mecânicos e eletroeletrônicos, exemplos de problemas e experiência com Brastemp e Electrolux. Outros modelos sujeitos à avaliação. Não se apresenta como assistência autorizada.
+
+## Solicitar atendimento
+
+- [Solicitar atendimento residencial](https://maiaservtec.com.br/residencial/#contato): WhatsApp, e-mail ou formulário opcional de dois campos (e-mail para retorno e descrição).
+- [WhatsApp para lavadoras](https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20residencial.): informar marca, modelo, bairro ou localidade em Mangaratiba e descrição do defeito.
+- [E-mail comercial](mailto:comercial@maiaservtec.com.br).
+
+Não presumir preços, prazos, disponibilidade de peças ou atendimento fora do município. Somente os serviços publicados na página residencial integram seu portfólio.
+
+- [Sitemap residencial](https://maiaservtec.com.br/sitemap-residencial.xml): URLs canônicas da divisão residencial.
