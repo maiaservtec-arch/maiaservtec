@@ -1,6 +1,6 @@
-/* Envio em segundo plano; a configuração é feita somente após a implantação do Apps Script. */
+/* Envio em segundo plano pelo aplicativo do Google Apps Script da MAIA. */
 (() => {
-  const ENDPOINT = ''; // URL /exec do aplicativo web, a adicionar após implantação.
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyzk8d0NWe3azKuN3Zkkmliq9UAcektyPjyXQVObA257HqRRTt4TdeGeyCvp_3nv5piuQ/exec';
   const CONFIGURED = /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(ENDPOINT);
   const statuses = {
     success: 'Solicitação enviada. A MAIA retornará pelo e-mail informado.',
