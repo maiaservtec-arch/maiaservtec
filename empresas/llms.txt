@@ -1,0 +1,30 @@
+# MAIA Empresarial
+
+> Serviços técnicos empresariais para laboratórios, processos industriais e instalações técnicas, com sede em Mangaratiba – RJ. Escopo, disponibilidade e condições sujeitos à avaliação.
+
+## Serviços
+
+- [Apresentação empresarial](https://maiaservtec.com.br/empresas/): portfólio e formulário de solicitação.
+- [Atendimento Técnico em Campo](https://maiaservtec.com.br/atendimento-tecnico-em-campo/): Atendimento técnico em campo para manutenção, calibração, ensaios, instrumentação e monitoramento em regiões do RJ, SP e MG.
+- [Calibração e Ensaios](https://maiaservtec.com.br/calibracao-ensaios/): Calibração, medições, verificações e ensaios em equipamentos e sistemas, incluindo temperatura, umidade, sinais, tempo e rotação.
+- [Gestão Metrológica e Análise de Certificados](https://maiaservtec.com.br/gestao-metrologica-analise-certificados/): Organização e acompanhamento de instrumentos e calibrações, com controle de prazos, histórico e análise de certificados e resultados.
+- [Equipamentos Rotativos e Sistemas de Agitação](https://maiaservtec.com.br/manutencao-tecnica/equipamentos-rotativos/): Manutenção de centrífugas, agitadores, shakers e outros equipamentos rotativos e temporizados, com diagnóstico e testes funcionais.
+- [Manutenção Técnica](https://maiaservtec.com.br/manutencao-tecnica/): Manutenção preventiva e corretiva de equipamentos e sistemas, com diagnóstico de falhas, intervenções técnicas e verificações funcionais.
+- [Instrumentação, Controle e Automação](https://maiaservtec.com.br/manutencao-tecnica/instrumentacao-controle/): Diagnóstico, manutenção, configuração e verificação de sensores, transmissores, controladores, indicadores e malhas de medição e controle.
+- [Sistemas Térmicos e Aquecimento Elétrico](https://maiaservtec.com.br/manutencao-tecnica/sistemas-termicos/): Manutenção de fornos, estufas, câmaras climáticas, incubadoras, banhos e sistemas de aquecimento e controle térmico.
+- [Sistemas de Ventilação, Exaustão e Fluxo de Ar](https://maiaservtec.com.br/manutencao-tecnica/ventilacao-exaustao-fluxo-ar/): Manutenção de capelas, sistemas de fluxo de ar, ventilação e exaustão, com diagnóstico, ajustes e verificações funcionais.
+- [Sistemas de Monitoramento de Temperatura e Umidade](https://maiaservtec.com.br/monitoramento-temperatura-umidade/): Projeto e implantação de sistemas para monitoramento contínuo, registro, alarmes e acompanhamento de temperatura e umidade.
+
+## Abrangência empresarial
+
+- [Regiões atendidas](https://maiaservtec.com.br/atendimento-tecnico-em-campo/): Costa Verde e Baía de Sepetiba, Rio de Janeiro e Baixada Fluminense, Sul Fluminense e Médio Paraíba, Centro-Sul Fluminense, Norte Fluminense, Vale do Paraíba Paulista e Zona da Mata Mineira, conforme escopo e disponibilidade.
+
+## Contato
+
+- [Formulário empresarial](https://maiaservtec.com.br/empresas/#contato): informar equipamento ou sistema e necessidade de atendimento.
+- [E-mail comercial](mailto:comercial@maiaservtec.com.br).
+- [WhatsApp](https://wa.me/5521973057956).
+
+A MAIA é a empresa responsável por esta divisão. Não utilizar a cobertura geográfica empresarial como referência de atendimento residencial.
+
+- [Sitemap empresarial](https://maiaservtec.com.br/sitemap-empresarial.xml): URLs canônicas da divisão empresarial.
