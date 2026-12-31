@@ -35,6 +35,7 @@
   <script defer src="/_vercel/insights/script.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MAIA","item":"https://maiaservtec.com.br/"},{"@type":"ListItem","position":2,"name":"Residencial","item":"https://maiaservtec.com.br/residencial/"}]},{"@type":"Service","@id":"https://maiaservtec.com.br/residencial/#service","name":"Assistência técnica residencial","description":"Atendimento domiciliar para manutenção de máquinas de lavar roupa no município de Mangaratiba, RJ. Diagnóstico e reparo de lavadoras.","serviceType":"Assistência técnica residencial","url":"https://maiaservtec.com.br/residencial/","provider":{"@id":"https://maiaservtec.com.br/#business"},"audience":{"@type":"Audience","audienceType":"Clientes residenciais"},"areaServed":{"@type":"City","name":"Mangaratiba","containedInPlace":{"@type":"State","name":"Rio de Janeiro"}},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Assistência técnica residencial","itemListElement":[{"@type":"Offer","itemOffered":{"@id":"https://maiaservtec.com.br/residencial/lavadoras/#service","name":"Manutenção de lavadoras de roupas"}}]}}]}</script>
   <link rel="describedby" href="/residencial/llms.txt" type="text/plain">
+  <link rel="stylesheet" href="../assets/contact.css">
 </head>
 <body>
 
@@ -47,7 +48,34 @@
 
 
 <main id="top">
-<section class="hero"><div class="container hero-inner"><img class="hero-logo" src="../assets/logo-maia-header.png" width="260" height="132" fetchpriority="high" decoding="async" alt="MAIA Serviços Técnicos"><h1>MAIA RESIDENCIAL</h1><p class="lead">Assistência técnica domiciliar no município de Mangaratiba – RJ.</p></div></section><section class="section"><div class="container service-stack "><article class="service-block"><h2><a href="/residencial/lavadoras/">Manutenção de máquinas de lavar roupa</a></h2><p class="service-intro">Diagnóstico de falhas e reparos mecânicos e eletroeletrônicos em lavadoras domésticas.</p><a class="division-link" href="/residencial/lavadoras/">Conhecer o atendimento a lavadoras <span aria-hidden="true">→</span></a></article></div></section><section class="section"><div class="container"><div class="section-head"><h2>Região atendida</h2></div><div class="copy"><p>Atendimento domiciliar no município de Mangaratiba, incluindo Muriqui. As visitas são combinadas conforme disponibilidade.</p></div></div></section><section id="contato"><div class="container"><div class="section-head"><h2>Solicitar atendimento</h2><p class="lead">Envie a marca e o modelo da lavadora, o bairro ou localidade em Mangaratiba e uma descrição do problema. A avaliação do atendimento e o orçamento dependem dessas informações.</p></div><div class="contact-actions"><a class="contact-action" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20para%20a%20minha%20lavadora%20de%20roupas.%0AMarca%3A%0AModelo%3A%0ABairro%2Flocalidade%20em%20Mangaratiba%3A%0ADefeito%20apresentado%3A" target="_blank" rel="noopener noreferrer">Solicitar atendimento pelo WhatsApp</a><a href="mailto:comercial@maiaservtec.com.br">comercial@maiaservtec.com.br</a></div></div></section>
+<section class="hero"><div class="container hero-inner"><img class="hero-logo" src="../assets/logo-maia-header.png" width="260" height="132" fetchpriority="high" decoding="async" alt="MAIA Serviços Técnicos"><h1>MAIA RESIDENCIAL</h1><p class="lead">Assistência técnica domiciliar no município de Mangaratiba – RJ.</p></div></section><section class="section"><div class="container service-stack "><article class="service-block"><h2><a href="/residencial/lavadoras/">Manutenção de máquinas de lavar roupa</a></h2><p class="service-intro">Diagnóstico de falhas e reparos mecânicos e eletroeletrônicos em lavadoras domésticas.</p><a class="division-link" href="/residencial/lavadoras/">Conhecer o atendimento a lavadoras <span aria-hidden="true">→</span></a></article></div></section><section class="section"><div class="container"><div class="section-head"><h2>Região atendida</h2></div><div class="copy"><p>Atendimento domiciliar no município de Mangaratiba, incluindo Muriqui. As visitas são combinadas conforme disponibilidade.</p></div></div></section><section id="contato">
+  <div class="container">
+    <div class="section-head">
+      <h2>Solicitar atendimento</h2>
+      <p class="lead" id="orientacao-contato">Informe o equipamento, bairro ou localidade e o problema apresentado, se souber.</p>
+    </div>
+    <div class="request-channels" aria-label="Canais de atendimento">
+      <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20residencial." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
+      <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20residencial%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
+    </div>
+    <details class="request-details">
+      <summary>Enviar solicitação pelo site</summary>
+      <div class="contact-card">
+        <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
+          <input type="hidden" name="_subject" value="Solicitação de atendimento residencial - MAIA">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="ORIGEM_PAGINA" value="RESIDENCIAL">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+          <input type="hidden" name="_next" value="https://maiaservtec.com.br/residencial/#contato">
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
+          <button type="submit">Enviar solicitação</button>
+        </form>
+      </div>
+    </details>
+  </div>
+</section>
 </main>
 
 <footer class="legacy-footer">
@@ -57,7 +85,7 @@
   <div class="footer-links"><a href="/">MAIA Serviços Técnicos</a> · <a href="/privacidade/">Privacidade</a></div>
 </footer>
 
-<a href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20para%20a%20minha%20lavadora%20de%20roupas.%0AMarca%3A%0AModelo%3A%0ABairro%2Flocalidade%20em%20Mangaratiba%3A%0ADefeito%20apresentado%3A" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar com a MAIA pelo WhatsApp">
+<a href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20residencial." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar com a MAIA pelo WhatsApp">
   <svg viewBox="0 0 32 32" class="whatsapp-icon" aria-hidden="true">
     <path d="M16.05 32h-.05c-2.68 0-5.3-.7-7.66-2.03l-8.34 2.19 2.23-8.13A15.93 15.93 0 0 1 0 15.95C0 7.15 7.18 0 16 0s16 7.15 16 15.95c0 8.8-7.18 16.05-15.95 16.05zm-7.6-5.28l.45.27a13.25 13.25 0 0 0 7.1 2.06c7.32 0 13.28-5.96 13.28-13.3S23.32 2.45 16 2.45 2.72 8.41 2.72 15.75c0 2.44.66 4.8 1.9 6.82l.3.48-1.32 4.8 4.85-1.33zM23.18 20.2c-.38-.2-2.3-1.14-2.65-1.27-.36-.13-.62-.2-.88.2-.26.4-.98 1.26-1.2 1.53-.23.26-.45.3-.84.1-2.22-.98-3.92-2.26-5.4-4.76-.23-.38 0-.58.2-.77.17-.18.38-.45.56-.67.18-.23.24-.38.36-.64.12-.26.06-.5-.03-.7-.1-.2-.88-2.14-1.2-2.92-.32-.77-.65-.66-.88-.66l-.76-.02c-.26 0-.7.1-1.06.48-.36.4-1.4 1.36-1.4 3.32 0 1.96 1.43 3.86 1.63 4.12.2.26 2.8 4.28 6.8 6.02 2.38 1.03 3.32 1.1 4.56.93 1.05-.15 3.23-1.32 3.68-2.6.45-1.27.45-2.36.32-2.6-.13-.2-.5-.33-.88-.53z" fill="currentColor"></path>
   </svg>

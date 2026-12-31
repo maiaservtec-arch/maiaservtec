@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MAIA Serviços Técnicos | Empresarial e Residencial</title>
-  <meta name="description" content="MAIA Serviços Técnicos: atendimento empresarial para equipamentos e sistemas técnicos e assistência residencial a lavadoras de roupas em Mangaratiba, RJ.">
+  <meta name="description" content="MAIA Serviços Técnicos. Conheça as divisões empresarial e residencial e escolha as soluções adequadas às suas necessidades.">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#2F9E44">
   <link rel="canonical" href="https://maiaservtec.com.br/">
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="MAIA Serviços Técnicos">
   <meta property="og:title" content="MAIA Serviços Técnicos | Empresarial e Residencial">
-  <meta property="og:description" content="MAIA Serviços Técnicos: atendimento empresarial para equipamentos e sistemas técnicos e assistência residencial a lavadoras de roupas em Mangaratiba, RJ.">
+  <meta property="og:description" content="MAIA Serviços Técnicos. Conheça as divisões empresarial e residencial e escolha as soluções adequadas às suas necessidades.">
   <meta property="og:url" content="https://maiaservtec.com.br/">
   <meta property="og:image" content="https://maiaservtec.com.br/og-maia.png">
   <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
   <meta property="og:image:alt" content="MAIA Serviços Técnicos">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MAIA Serviços Técnicos | Empresarial e Residencial">
-  <meta name="twitter:description" content="MAIA Serviços Técnicos: atendimento empresarial para equipamentos e sistemas técnicos e assistência residencial a lavadoras de roupas em Mangaratiba, RJ.">
+  <meta name="twitter:description" content="MAIA Serviços Técnicos. Conheça as divisões empresarial e residencial e escolha as soluções adequadas às suas necessidades.">
   <meta name="twitter:image" content="https://maiaservtec.com.br/og-maia.png">
   <!-- SOCIAL_META_END -->
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -35,6 +35,7 @@
   <script defer src="/_vercel/insights/script.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://maiaservtec.com.br/#business","name":"MAIA Serviços Técnicos","url":"https://maiaservtec.com.br/","email":"comercial@maiaservtec.com.br","logo":"https://maiaservtec.com.br/android-chrome-512x512.png","address":{"@type":"PostalAddress","addressLocality":"Mangaratiba","addressRegion":"RJ","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"comercial@maiaservtec.com.br","url":"https://wa.me/5521973057956","telephone":"+55-21-97305-7956"},"telephone":"+55-21-97305-7956"},{"@type":"WebSite","@id":"https://maiaservtec.com.br/#website","url":"https://maiaservtec.com.br/","name":"MAIA Serviços Técnicos","publisher":{"@id":"https://maiaservtec.com.br/#business"},"inLanguage":"pt-BR"}]}</script>
   <link rel="describedby" href="/llms.txt" type="text/plain">
+  <link rel="stylesheet" href="assets/contact.css">
 </head>
 <body>
 
@@ -47,7 +48,16 @@
 
 
 <main id="top">
-<section class="hero"><div class="container hero-inner"><img class="hero-logo" src="assets/logo-maia-header.png" width="260" height="132" fetchpriority="high" decoding="async" alt="MAIA Serviços Técnicos"><h1>MAIA SERVIÇOS TÉCNICOS</h1><p class="lead">Serviços técnicos para empresas e residências.</p></div></section><section class="section"><div class="container service-stack division-stack"><article class="service-block"><h2><a href="/empresas/">MAIA Empresarial</a></h2><p class="service-intro">Manutenção técnica, calibração e ensaios, monitoramento e gestão metrológica para laboratórios, indústria e instalações técnicas.</p><a class="division-link" href="/empresas/">Atendimento empresarial <span aria-hidden="true">→</span></a></article><article class="service-block"><h2><a href="/residencial/">MAIA Residencial</a></h2><p class="service-intro">Assistência técnica domiciliar para máquinas de lavar roupa no município de Mangaratiba – RJ.</p><a class="division-link" href="/residencial/">Atendimento residencial <span aria-hidden="true">→</span></a></article></div></section><section class="section alt" id="sobre">
+<section class="hero"><div class="container hero-inner"><img class="hero-logo" src="assets/logo-maia-header.png" width="260" height="132" fetchpriority="high" decoding="async" alt="MAIA Serviços Técnicos"><h1>MAIA SERVIÇOS TÉCNICOS</h1></div></section><section class="section"><div class="container service-stack division-stack">
+  <article class="service-block">
+    <h2>MAIA Empresarial</h2>
+    <a class="division-link" href="/empresas/">Soluções para a sua empresa <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="service-block">
+    <h2>MAIA Residencial</h2>
+    <a class="division-link" href="/residencial/">Soluções para sua residência <span aria-hidden="true">→</span></a>
+  </article>
+</div></section><section class="section alt" id="sobre">
     <div class="container">
       <div class="section-head"><h2>Sobre a MAIA</h2></div>
       <div class="about-copy">
@@ -58,27 +68,29 @@
   </section><section id="contato">
   <div class="container">
     <div class="section-head">
-      <h2>Contato</h2>
-      <p class="lead">Entre em contato para informar o equipamento, sistema ou necessidade de atendimento.</p>
+      <h2>Solicitar atendimento</h2>
+      <p class="lead" id="orientacao-contato">Descreva brevemente o atendimento que você precisa.</p>
     </div>
-    <div class="contact-layout">
+    <div class="request-channels" aria-label="Canais de atendimento">
+      <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
+      <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
+    </div>
+    <details class="request-details">
+      <summary>Enviar solicitação pelo site</summary>
       <div class="contact-card">
         <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Novo contato - MAIA Serviços Técnicos">
+          <input type="hidden" name="_subject" value="Solicitação de atendimento - MAIA">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="ORIGEM_PAGINA" value="HOME">
-          <input type="text" name="_honey" style="display:none">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
           <input type="hidden" name="_next" value="https://maiaservtec.com.br/#contato">
-
-          <label>NOME SOLICITANTE <input type="text" name="NOME_SOLICITANTE" autocomplete="name" required></label>
-          <label>EMAIL <input type="email" name="EMAIL" autocomplete="email" required></label>
-          <label>TELEFONE (opcional) <input type="tel" name="TELEFONE" autocomplete="tel"></label>
-          <label class="full">DESCRIÇÃO LIVRE <textarea name="DESCRICAO_LIVRE" rows="5" required></textarea></label>
-          <p class="privacy-note">Os dados enviados neste formulário serão utilizados para responder à sua solicitação e dar continuidade ao atendimento. <a href="/privacidade/">Saiba como tratamos seus dados.</a></p>
-          <button type="submit">Enviar</button>
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
+          <button type="submit">Enviar solicitação</button>
         </form>
       </div>
-    </div>
+    </details>
   </div>
 </section>
 </main>

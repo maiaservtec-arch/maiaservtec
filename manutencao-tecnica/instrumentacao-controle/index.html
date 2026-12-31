@@ -625,6 +625,7 @@ section.section:last-of-type{margin-bottom:20px}
   <script defer src="/_vercel/insights/script.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Empresarial","item":"https://maiaservtec.com.br/empresas/"},{"@type":"ListItem","position":2,"name":"Manutenção Técnica","item":"https://maiaservtec.com.br/manutencao-tecnica/"},{"@type":"ListItem","position":3,"name":"Instrumentação, Controle e Automação","item":"https://maiaservtec.com.br/manutencao-tecnica/instrumentacao-controle/"}]},{"@type":"Service","@id":"https://maiaservtec.com.br/manutencao-tecnica/instrumentacao-controle/#service","name":"Instrumentação, Controle e Automação","description":"Diagnóstico, manutenção, configuração e verificação de sensores, transmissores, controladores, indicadores e malhas de medição e controle.","serviceType":"Instrumentação, Controle e Automação","url":"https://maiaservtec.com.br/manutencao-tecnica/instrumentacao-controle/","provider":{"@id":"https://maiaservtec.com.br/#business"},"audience":{"@type":"Audience","audienceType":"Empresas, laboratórios e instituições"},"areaServed":["Mangaratiba","Itaguaí","Angra dos Reis","Rio de Janeiro","Duque de Caxias","Santa Cruz","Campos Elíseos","Piraí","Volta Redonda","Barra Mansa","Resende","Porto Real","Itatiaia","Três Rios","Macaé","Guaratinguetá","Taubaté","São José dos Campos","Juiz de Fora"]}]}</script>
   <link rel="describedby" href="/empresas/llms.txt" type="text/plain">
+  <link rel="stylesheet" href="../../assets/contact.css">
 </head>
 <body>
 
@@ -725,27 +726,29 @@ section.section:last-of-type{margin-bottom:20px}
 <section id="contato">
   <div class="container">
     <div class="section-head">
-      <h2>Contato</h2>
-      <p class="lead">Entre em contato para informar o equipamento, sistema ou necessidade de atendimento.</p>
+      <h2>Solicitar atendimento</h2>
+      <p class="lead" id="orientacao-contato">Informe o equipamento ou sistema, a localidade e a necessidade de atendimento.</p>
     </div>
-    <div class="contact-layout">
+    <div class="request-channels" aria-label="Canais de atendimento">
+      <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20empresarial." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
+      <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20empresarial%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
+    </div>
+    <details class="request-details">
+      <summary>Enviar solicitação pelo site</summary>
       <div class="contact-card">
         <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Novo contato - MAIA Serviços Técnicos">
+          <input type="hidden" name="_subject" value="Solicitação de atendimento empresarial - MAIA">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="ORIGEM_PAGINA" value="INSTRUMENTAÇÃO, CONTROLE E AUTOMAÇÃO">
-          <input type="text" name="_honey" style="display:none">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
           <input type="hidden" name="_next" value="https://maiaservtec.com.br/manutencao-tecnica/instrumentacao-controle/#contato">
-
-          <label>NOME SOLICITANTE <input type="text" name="NOME_SOLICITANTE" autocomplete="name" required></label>
-          <label>EMAIL <input type="email" name="EMAIL" autocomplete="email" required></label>
-          <label>TELEFONE (opcional) <input type="tel" name="TELEFONE" autocomplete="tel"></label>
-          <label class="full">DESCRIÇÃO LIVRE <textarea name="DESCRICAO_LIVRE" rows="5" required></textarea></label>
-          <p class="privacy-note">Os dados enviados neste formulário serão utilizados para responder à sua solicitação e dar continuidade ao atendimento. <a href="/privacidade/">Saiba como tratamos seus dados.</a></p>
-          <button type="submit">Enviar</button>
+          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
+          <button type="submit">Enviar solicitação</button>
         </form>
       </div>
-    </div>
+    </details>
   </div>
 </section>
 

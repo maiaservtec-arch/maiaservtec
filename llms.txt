@@ -6,15 +6,15 @@ As páginas públicas são a referência para escopo, preços não publicados, d
 
 ## Divisões
 
-- [MAIA Empresarial](https://maiaservtec.com.br/empresas/): manutenção técnica, calibração e ensaios, monitoramento e gestão metrológica para empresas e instituições.
+- [MAIA Empresarial](https://maiaservtec.com.br/empresas/): soluções para empresas e instituições.
 - [Índice textual empresarial](https://maiaservtec.com.br/empresas/llms.txt): serviços e localidades empresariais.
-- [MAIA Residencial](https://maiaservtec.com.br/residencial/): atendimento domiciliar em Mangaratiba, RJ, para lavadoras de roupas.
+- [MAIA Residencial](https://maiaservtec.com.br/residencial/): soluções para residências no município de Mangaratiba, RJ.
 - [Índice textual residencial](https://maiaservtec.com.br/residencial/llms.txt): serviço residencial e fluxo de atendimento.
 
 ## Contato e informações institucionais
 
-- [Página institucional](https://maiaservtec.com.br/): apresentação e contato.
-- [E-mail comercial](mailto:comercial@maiaservtec.com.br): solicitações de atendimento e orçamento.
+- [Página institucional](https://maiaservtec.com.br/): entrada institucional e canais de solicitação.
+- [E-mail comercial](mailto:comercial@maiaservtec.com.br): canal direto para solicitações de atendimento e orçamento.
 - [WhatsApp](https://wa.me/5521973057956): contato empresarial e residencial.
 - [Privacidade](https://maiaservtec.com.br/privacidade/): tratamento de dados pessoais.
 - [Sitemap](https://maiaservtec.com.br/sitemap.xml): índice dos sitemaps institucional, empresarial e residencial.

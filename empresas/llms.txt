@@ -4,7 +4,7 @@
 
 ## Serviços
 
-- [Apresentação empresarial](https://maiaservtec.com.br/empresas/): portfólio e formulário de solicitação.
+- [Apresentação empresarial](https://maiaservtec.com.br/empresas/): portfólio e canais de solicitação.
 - [Atendimento Técnico em Campo](https://maiaservtec.com.br/atendimento-tecnico-em-campo/): Atendimento técnico em campo para manutenção, calibração, ensaios, instrumentação e monitoramento em regiões do RJ, SP e MG.
 - [Calibração e Ensaios](https://maiaservtec.com.br/calibracao-ensaios/): Calibração, medições, verificações e ensaios em equipamentos e sistemas, incluindo temperatura, umidade, sinais, tempo e rotação.
 - [Gestão Metrológica e Análise de Certificados](https://maiaservtec.com.br/gestao-metrologica-analise-certificados/): Organização e acompanhamento de instrumentos e calibrações, com controle de prazos, histórico e análise de certificados e resultados.
@@ -21,7 +21,7 @@
 
 ## Contato
 
-- [Formulário empresarial](https://maiaservtec.com.br/empresas/#contato): informar equipamento ou sistema e necessidade de atendimento.
+- [Solicitar atendimento empresarial](https://maiaservtec.com.br/empresas/#contato): WhatsApp, e-mail ou formulário opcional de dois campos (e-mail para retorno e descrição). Informar equipamento ou sistema, localidade e necessidade de atendimento.
 - [E-mail comercial](mailto:comercial@maiaservtec.com.br).
 - [WhatsApp](https://wa.me/5521973057956).
 
