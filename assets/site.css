@@ -393,11 +393,13 @@ header{
 .link-card a{
   display:inline-block;
   margin-bottom:4px;
-  color:var(--text);
-  font-size:.96rem;
-  font-weight:700;
+  color:var(--green-dark);
+  font-size:.92rem;
+  font-weight:750;
+  text-decoration:underline;
+  text-underline-offset:3px;
 }
-.link-card a:hover{color:var(--green-dark)}
+.link-card a:hover{color:var(--green-dark);background:var(--green-soft)}
 .link-card p{
   margin:0;
   max-width:800px;
