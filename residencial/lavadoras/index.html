@@ -36,6 +36,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MAIA Residencial","item":"https://maiaservtec.com.br/residencial/"},{"@type":"ListItem","position":2,"name":"Lavadoras","item":"https://maiaservtec.com.br/residencial/lavadoras/"}]},{"@type":"Service","@id":"https://maiaservtec.com.br/residencial/lavadoras/#service","name":"Manutenção e conserto de máquinas de lavar roupa","description":"Manutenção e conserto de lavadoras de roupa em Mangaratiba, RJ. Diagnóstico de falhas, reparos mecânicos e eletroeletrônicos, com atendimento domiciliar mediante agendamento.","serviceType":"Manutenção e conserto de máquinas de lavar roupa","url":"https://maiaservtec.com.br/residencial/lavadoras/","provider":{"@id":"https://maiaservtec.com.br/#business"},"audience":{"@type":"Audience","audienceType":"Clientes residenciais"},"areaServed":{"@type":"City","name":"Mangaratiba","containedInPlace":{"@type":"State","name":"Rio de Janeiro"}}}]}</script>
   <link rel="describedby" href="/residencial/llms.txt" type="text/plain">
   <link rel="stylesheet" href="../../assets/contact.css">
+  <script defer src="/assets/contact.js"></script>
 </head>
 <body>
 
@@ -58,19 +59,17 @@
       <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento%20residencial." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
       <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20residencial%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
     </div>
-    <details class="request-details">
-      <summary>Enviar solicitação pelo site</summary>
+    <details class="request-details" data-request-composer hidden>
+      <summary>Preparar mensagem de atendimento</summary>
       <div class="contact-card">
-        <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Solicitação de atendimento residencial - MAIA">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="ORIGEM_PAGINA" value="RESIDENCIAL - LAVADORAS">
-          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-          <input type="hidden" name="_next" value="https://maiaservtec.com.br/residencial/lavadoras/#contato">
-          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
-          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
-          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
-          <button type="submit">Enviar solicitação</button>
+        <form data-request-form data-subject="Solicitação de atendimento residencial - MAIA" data-origin="MAIA Residencial — Lavadoras" data-page="https://maiaservtec.com.br/residencial/lavadoras/">
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" rows="4" maxlength="1000" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="request-hint">Escolha o canal para abrir a mensagem preparada. Você confirma o envio no WhatsApp ou no e-mail.</p>
+          <div class="request-compose-actions">
+            <button type="submit" data-channel="whatsapp">Abrir no WhatsApp</button>
+            <button type="submit" data-channel="email">Abrir no e-mail</button>
+          </div>
+          <p class="privacy-note">Ao abrir um canal, a descrição será disponibilizada ao serviço escolhido. <a href="/privacidade/">Aviso de privacidade</a>.</p>
         </form>
       </div>
     </details>

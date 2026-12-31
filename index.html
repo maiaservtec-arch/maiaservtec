@@ -36,6 +36,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://maiaservtec.com.br/#business","name":"MAIA Serviços Técnicos","url":"https://maiaservtec.com.br/","email":"comercial@maiaservtec.com.br","logo":"https://maiaservtec.com.br/android-chrome-512x512.png","address":{"@type":"PostalAddress","addressLocality":"Mangaratiba","addressRegion":"RJ","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"comercial@maiaservtec.com.br","url":"https://wa.me/5521973057956","telephone":"+55-21-97305-7956"},"telephone":"+55-21-97305-7956"},{"@type":"WebSite","@id":"https://maiaservtec.com.br/#website","url":"https://maiaservtec.com.br/","name":"MAIA Serviços Técnicos","publisher":{"@id":"https://maiaservtec.com.br/#business"},"inLanguage":"pt-BR"}]}</script>
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <link rel="stylesheet" href="assets/contact.css">
+  <script defer src="/assets/contact.js"></script>
 </head>
 <body>
 
@@ -75,19 +76,17 @@
       <a class="request-channel request-channel-whatsapp" href="https://wa.me/5521973057956?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20atendimento." target="_blank" rel="noopener noreferrer">WhatsApp <span>(21) 97305-7956</span></a>
       <a class="request-channel request-channel-email" href="mailto:comercial@maiaservtec.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20atendimento%20-%20MAIA">E-mail <span>comercial@maiaservtec.com.br</span></a>
     </div>
-    <details class="request-details">
-      <summary>Enviar solicitação pelo site</summary>
+    <details class="request-details" data-request-composer hidden>
+      <summary>Preparar mensagem de atendimento</summary>
       <div class="contact-card">
-        <form action="https://formsubmit.co/comercial@maiaservtec.com.br" method="POST">
-          <input type="hidden" name="_subject" value="Solicitação de atendimento - MAIA">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="ORIGEM_PAGINA" value="HOME">
-          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-          <input type="hidden" name="_next" value="https://maiaservtec.com.br/#contato">
-          <label for="solicitacao-email">E-mail para retorno <input id="solicitacao-email" type="email" name="EMAIL" autocomplete="email" required></label>
-          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" name="DESCRICAO_LIVRE" rows="4" aria-describedby="orientacao-contato" required></textarea></label>
-          <p class="privacy-note">Usaremos seus dados para responder à solicitação. <a href="/privacidade/">Aviso de privacidade</a>.</p>
-          <button type="submit">Enviar solicitação</button>
+        <form data-request-form data-subject="Solicitação de atendimento - MAIA" data-origin="MAIA Serviços Técnicos — Página institucional" data-page="https://maiaservtec.com.br/">
+          <label for="solicitacao-descricao">O que você precisa? <textarea id="solicitacao-descricao" rows="4" maxlength="1000" aria-describedby="orientacao-contato" required></textarea></label>
+          <p class="request-hint">Escolha o canal para abrir a mensagem preparada. Você confirma o envio no WhatsApp ou no e-mail.</p>
+          <div class="request-compose-actions">
+            <button type="submit" data-channel="whatsapp">Abrir no WhatsApp</button>
+            <button type="submit" data-channel="email">Abrir no e-mail</button>
+          </div>
+          <p class="privacy-note">Ao abrir um canal, a descrição será disponibilizada ao serviço escolhido. <a href="/privacidade/">Aviso de privacidade</a>.</p>
         </form>
       </div>
     </details>
